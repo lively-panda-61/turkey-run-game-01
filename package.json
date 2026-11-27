@@ -1,0 +1,1 @@
+{"description":"Gobble Dash — a turkey escape game. Entry for make.fun turkey-run-game-01.","name":"gobble-dash","private":true,"scripts":{"serve":"node serve.ts","test":"node --test tests/*.test.mjs"},"type":"module","version":"1.0.0"}
